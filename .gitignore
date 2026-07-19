@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+model.keras
+
+.history/
+
+.vscode/
+
+*.h5
+*.keras
